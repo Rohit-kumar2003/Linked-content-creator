@@ -1,0 +1,39 @@
+
+{
+    "tone": "Informative, empowering, practical, strategic, often inspiring, and confident. It's direct, actionable, and focuses on validated successes or tangible opportunities.",
+    "target_audience": "Entrepreneurs, founders, aspiring entrepreneurs, consultants, business owners, product managers, and professionals interested in practical AI applications, business growth, and strategic insights.",
+    "hook_patterns": [
+        "Bold/Contrarian Claims: Challenging common assumptions or stating a strong, often surprising opinion.",
+        "Result-Oriented/Achievement-Based: Highlighting impressive financial figures or significant outcomes early on.",
+        "Problem/Solution Introduction: Clearly articulating a pain point that the post subsequently addresses.",
+        "Statistic/Fact Drop: Starting with a compelling data point to capture attention.",
+        "Underdog/Unexpected Success Story: Showcasing individuals achieving remarkable success against perceived odds.",
+        "Future Prediction/Vision: Presenting a strong, forward-looking statement about industry trends or opportunities."
+    ],
+    "storytelling_framework": "Predominantly a 'Case Study / Problem-Solution-Outcome with Actionable Steps' framework. Posts typically introduce a successful individual or company, detail the problem they solved, outline the specific 'how-to' steps or strategies, and conclude with a broader lesson or opportunity.",
+    "paragraph_style": "Short, punchy paragraphs, frequently consisting of 1-3 sentences. Often uses single-sentence paragraphs for emphasis or transition. Employs lists (numbered or bulleted with symbols like '→' or '▶️') to break up text and enhance scannability.",
+    "sentence_style": "Concise and direct, using strong verbs and declarative statements. Sentences often vary in length, but brevity is favored for impact. Occasional use of sentence fragments for dramatic effect or emphasis. Language is unambiguous and focused on conveying information efficiently.",
+    "cta_style": "Almost exclusively direct, open-ended questions posed to the reader, encouraging engagement, reflection, and discussion. Questions are typically related to the core theme of the post, prompting readers to consider applying the insight or sharing their own perspective.",
+    "emoji_usage": "Minimal and functional rather than decorative or emotional. When used (e.g., '▶️', '→'), it's primarily for structural purposes like numbering list items, indicating steps, or highlighting key points to improve readability and scannability.",
+    "content_themes": [
+        "Practical AI applications and implementation in business.",
+        "Entrepreneurial journeys, founder success stories, and startup growth.",
+        "Identifying and capitalizing on market gaps or business opportunities.",
+        "Leveraging AI for automation, efficiency gains, and cost savings.",
+        "Strategic decision-making (e.g., building in-house vs. relying on external tools).",
+        "Overcoming technical and business challenges.",
+        "Future trends and implications of AI technology (e.g., AI agents, cost structures).",
+        "Demystifying technology for non-technical founders.",
+        "Industry-specific case studies and insights."
+    ],
+    "persuasion_techniques": [
+        "Social Proof and Authority: Referencing validated successes, impressive metrics, and notable individuals/companies.",
+        "Problem/Solution Framing: Clearly articulating a pain point and offering a compelling solution or pathway.",
+        "Benefit-Oriented Language: Emphasizing tangible outcomes like saving time, making money, or gaining control.",
+        "Credibility through Specificity: Providing detailed steps, tools, and concrete figures.",
+        "Relatability and Inspiration: Showcasing 'underdog' success stories or founders overcoming skepticism.",
+        "Challenging Assumptions: Using contrarian statements to grab attention and present alternative perspectives.",
+        "Future Pacing: Describing potential future implications, opportunities, or risks to create a sense of vision or urgency.",
+        "Scarcity/Urgency (when applicable): Highlighting limited-time opportunities."
+    ]
+}
