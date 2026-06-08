@@ -1,9 +1,4 @@
-import google.generativeai as genai
-from config import gemini_token
-
-genai.configure(api_key=gemini_token)
-
-model = genai.GenerativeModel("gemini-2.5-flash")
+import ollama
 
 def analyze_style(posts):
 
