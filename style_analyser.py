@@ -29,9 +29,17 @@ Posts:
 {posts}
 """
 
-    response = model.generate_content(prompt)
+    response = ollama.chat(
+        model="gemma3:1b ",
+        messages=[
+            {
+                "role": "user",
+                "content": prompt
+            }
+        ]
+    )
 
-    return response.text
+    return response["message"]["content"]
 
 
 with open("post.txt", "r", encoding="utf-8") as f:
